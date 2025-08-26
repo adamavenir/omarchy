@@ -110,6 +110,7 @@ sudo pacman -S --noconfirm --needed \
   whois \
   wiremix \
   wireplumber \
+  wireless-regdb \
   wl-clip-persist \
   wl-clipboard \
   wl-screenrec \
